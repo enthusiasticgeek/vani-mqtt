@@ -4,5 +4,7 @@ fn main() -> i64 {
   assert(mqtt_self_test() == 1);
   assert(mqtt_buffer_builders_self_test() == 1);
   assert(mqtt_hostile_input_self_test() == 1);
+  assert(mqtt_connect_full_self_test() == 1);
+  print "mqtt: host tests PASS (incl. CONNECT with will + credentials)";
   return 0;
 }
